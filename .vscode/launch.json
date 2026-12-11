@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "API: FastAPI", "type": "debugpy", "request": "launch", "module": "uvicorn", "args": ["backend.app.main:app", "--port", "8000", "--no-access-log"], "cwd": "${workspaceFolder}", "envFile": "${workspaceFolder}/.env", "justMyCode": true},
+    {"name": "ML: train", "type": "debugpy", "request": "launch", "module": "ml.train", "args": ["--data-path", "data/diabetes_binary_5050split_health_indicators_BRFSS2015.csv", "--recall-target", "0.80"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "UI: browser", "type": "pwa-chrome", "request": "launch", "url": "http://localhost:5173", "webRoot": "${workspaceFolder}/frontend/src"}
+  ]
+}

@@ -1,0 +1,42 @@
+DIABETES PREDICTION - PHASE 1 DATA AUDIT
+Status: passed
+Python: 3.11.17 | Seed: 42
+Dataset SHA-256: 873128ba0264d66a8b09bb6158f21fd4bedc10459d1ed5ecad3b94167a9539b4
+Feature schema SHA-256: 7004d01a613eb80b21011eba113c2c8b82d7c1282f5782daca044ffad2b70a58
+pi_target: null (illustrative prevalence adjustment disabled)
+No model trained; no accuracy, recall, or other predictive metrics computed.
+
+Rows: 70,692 | Features: 21
+Class counts: 0=35,346; 1=35,346 | class-1 share=0.500000
+Unique profiles: 68,649 | repeated profiles: 1,455
+Exact duplicate rows beyond first: 1,635
+Mixed-label profiles: 408 | largest profile: 12 rows
+Handling: retain every row; group by all 21 inputs regardless of label.
+
+GROUPED
+Partition       Rows   Row share    Class 0    Class 1   Class1 share   Profiles  Mixed
+train         42,418     0.6000     21,208     21,210       0.500024     41,199    246
+calibration   10,604     0.1500      5,303      5,301       0.499906     10,295     60
+threshold      7,068     0.1000      3,534      3,534       0.500000      6,865     39
+test          10,602     0.1500      5,301      5,301       0.500000     10,290     63
+Rows disjoint/exhaustive: True | Profiles disjoint: True
+Profiles crossing partitions: 0 | test rows matching a training profile: 0
+
+PLAIN_STRATIFIED
+Partition       Rows   Row share    Class 0    Class 1   Class1 share   Profiles  Mixed
+train         42,420     0.6001     21,210     21,210       0.500000     41,582    171
+calibration   10,602     0.1500      5,301      5,301       0.500000     10,546      8
+threshold      7,068     0.1000      3,534      3,534       0.500000      7,043      5
+test          10,602     0.1500      5,301      5,301       0.500000     10,521     12
+Rows disjoint/exhaustive: True | Profiles disjoint: False
+Profiles crossing partitions: 917 | test rows matching a training profile: 392
+
+Sensitivity: data distributions only; predictive performance comparison is Phase 2.
+Detailed category frequencies, numeric summaries, profile-size histograms and split differences are in data_report.json.
+
+Notes:
+- Numeric validation and a filename do not authenticate dataset provenance or target mapping.
+- An identical profile is not proof of duplicate respondents. No records are removed.
+- Plain stratification may share profiles across partitions; it is a sensitivity analysis.
+- Full-dataset and held-out summaries are for auditing only, never fitted preprocessing.
+- Target mapping remains unverified from publisher preprocessing; numerical CSV checks cannot resolve prediabetes/pregnancy-only recoding.

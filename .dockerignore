@@ -1,0 +1,14 @@
+.git
+.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+frontend/node_modules
+frontend/dist
+data
+artifacts
+reports
+.env
+**/.env.local
+*.zip
+.coverage

@@ -1,0 +1,5 @@
+{
+  "name": "diabetes-prediction-workspace",
+  "private": true,
+  "scripts": {"dev": "python3 scripts/dev.py --host 0.0.0.0", "build": "npm --prefix frontend run build"}
+}

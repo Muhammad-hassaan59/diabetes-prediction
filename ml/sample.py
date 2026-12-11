@@ -1,0 +1,25 @@
+"""Illustrative answers only; never used as defaults or performance evidence."""
+
+SAMPLE_PROFILE = {
+    "HighBP": 1,
+    "HighChol": 1,
+    "CholCheck": 1,
+    "BMI": 29.5,
+    "Smoker": 0,
+    "Stroke": 0,
+    "HeartDiseaseorAttack": 0,
+    "PhysActivity": 1,
+    "Fruits": 1,
+    "Veggies": 1,
+    "HvyAlcoholConsump": 0,
+    "AnyHealthcare": 1,
+    "NoDocbcCost": 0,
+    "GenHlth": 3,
+    "MentHlth": 2,
+    "PhysHlth": 3,
+    "DiffWalk": 0,
+    "Sex": 1,
+    "Age": 8,
+    "Education": 5,
+    "Income": 6,
+}

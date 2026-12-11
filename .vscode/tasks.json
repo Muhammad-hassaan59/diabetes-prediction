@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Full stack dev", "type": "process", "command": "${command:python.interpreterPath}", "args": ["scripts/dev.py"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []},
+    {"label": "Python tests", "type": "process", "command": "${command:python.interpreterPath}", "args": ["-m", "pytest"], "group": "test", "problemMatcher": []},
+    {"label": "Frontend tests", "type": "shell", "command": "npm --prefix frontend test", "group": "test", "problemMatcher": []},
+    {"label": "Frontend build", "type": "shell", "command": "npm --prefix frontend run build", "group": "build", "problemMatcher": []},
+    {"label": "Compose up", "type": "shell", "command": "docker compose up --build", "problemMatcher": []}
+  ]
+}
